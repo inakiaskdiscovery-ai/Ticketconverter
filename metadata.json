@@ -1,0 +1,5 @@
+{
+  "name": "Tour Reservation Parser",
+  "description": "An intelligent tool that extracts key booking details from tour reservation emails and formats them into a standardized summary using the Gemini API.",
+  "requestFramePermissions": []
+}
